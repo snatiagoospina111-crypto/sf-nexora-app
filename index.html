@@ -1,0 +1,70 @@
+ 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SF Nexora Technologies</title>
+<style>
+body {
+  background: #081222;
+  color: white;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+header {
+  text-align: center;
+  padding: 25px 0;
+}
+h1 { color: #38bdf8; }
+button {
+  background: #142c46;
+  color: white;
+  border: 1px solid #38bdf8;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 6px 0;
+  width: 100%;
+  font-size: 17px;
+}
+section {
+  background: #142238;
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+footer {
+  text-align: center;
+  color: #94a3b8;
+  margin-top: 30px;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>SF NEXORA</h1>
+<h3>TECHNOLOGIES S.A.S.</h3>
+<p>Innovación y soluciones tecnológicas</p>
+</header>
+<button onclick="abrir('Gestión empresarial','Administración de proyectos y operaciones.')">📊 Gestión empresarial</button>
+<button onclick="abrir('Inteligencia artificial','Soluciones y automatización con IA.')">🤖 Inteligencia artificial</button>
+<button onclick="abrir('Clientes','Área de gestión de clientes.')">👥 Clientes</button>
+<button onclick="abrir('Finanzas','Área de ingresos y gastos.')">💰 Finanzas</button>
+<button onclick="abrir('Ciberseguridad','Protección y análisis de riesgos.')">🔒 Ciberseguridad</button>
+<button onclick="abrir('Desarrollo de software','Aplicaciones y soluciones digitales.')">💻 Desarrollo de software</button>
+<button onclick="abrir('Soporte técnico','Asistencia tecnológica.')">⚙️ Soporte técnico</button>
+<section>
+<h2 id="titulo">Bienvenido</h2>
+<p id="contenido">Selecciona un servicio para comenzar.</p>
+</section>
+<footer>SF Nexora Technologies © 2026</footer>
+<script>
+function abrir(titulo, contenido) {
+  document.getElementById('titulo').textContent = titulo;
+  document.getElementById('contenido').textContent = contenido;
+  document.querySelector('section').scrollIntoView({behavior:'smooth'});
+}
+</script>
+</body>
+</html>
